@@ -45,6 +45,7 @@ article {
 
 .article-list {
     display: flex;
+    flex-wrap: wrap;
 }
 
 .item {
