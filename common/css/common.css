@@ -36,3 +36,12 @@ body {
 header {
 	width: 100%;
 }
+
+/* 左侧 文本 距离 */
+.margin-left-text {
+	margin: 1px 1px 1px 5vw;
+	padding: 1px 5px;
+	background: var(--content-background-color);
+	border: var(--border);
+	border-radius: 5px;
+}

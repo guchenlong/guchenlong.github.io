@@ -10,15 +10,6 @@ a {
     color: rgb(16, 127, 238);
 }
 
-/* 左侧文本距离 */
-.margin-left-text {
-    margin: 1px 1px 1px 5vw;
-    padding: 1px 5px;
-    background: var(--content-background-color);
-    border: var(--border);
-    border-radius: 5px;
-}
-
 /* layout */
 body {
     display: flex;

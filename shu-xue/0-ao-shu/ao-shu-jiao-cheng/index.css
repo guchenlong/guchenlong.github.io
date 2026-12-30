@@ -2,7 +2,6 @@
 * {
 	margin: 0;
 	padding: 0;
-	background: rgb(245, 220, 198);
 	font-size: 14px;
 }
 
@@ -15,8 +14,8 @@ a {
 .margin-left-text {
 	margin: 1px 1px 1px 5vw;
 	padding: 1px 5px;
-	background: rgb(248, 233, 221);
-	border: 1px solid #fff;
+	background: var(--content-background-color);
+	border: var(--border);
 	border-radius: 5px;
 }
 
@@ -26,6 +25,8 @@ body {
 	flex-direction: column;
 	align-items: center;
 	min-height: 100vh;
+	background: var(--background-color);
+	color: var(--font-color);
 }
 
 header {
