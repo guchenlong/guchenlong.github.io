@@ -1,12 +1,11 @@
 * {
     margin: 0;
     padding: 0;
-    background-color: #fefefc;
 }
 
 a {
     text-decoration: none;
-    color: rgb(6, 130, 253);
+    color: #7A4A32;
 }
 
 body {
@@ -15,6 +14,8 @@ body {
     display: flex;
     align-items: center;
     flex-direction: column;
+    background: #F4EDDF;
+    background: var(--background-color);
 }
 
 header {
@@ -22,7 +23,7 @@ header {
     height: 40px;
     line-height: 40px;
     text-align: center;
-    border-bottom: 1px solid #ddd;
+    border-bottom: var(--border);
 }
 
 main {
@@ -34,9 +35,10 @@ main {
 
 article {
     margin: 10px;
-    padding: 2px;
-    border: 1px solid #ddd;
+    padding: 10px;
+    border: var(--border);
     border-radius: 5px;
+    background: var(--content-background-color);
 }
 
 .article-title {
@@ -49,8 +51,9 @@ article {
 }
 
 .item {
-    padding: 5px 10px;
+    padding: 4px 10px;
     margin: 5px;
-    border: 1px solid #ddd;
+    border: var(--border);
     border-radius: 5px;
+    background: #fff;
 }

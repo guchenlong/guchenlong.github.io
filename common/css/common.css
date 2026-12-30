@@ -1,13 +1,28 @@
+:root {
+	/* -- 颜色 -- */
+	/* 背景 · 颜色 */
+	--background-color: #F4EDDF;
+	/* 内容 · 背景 · 颜色 */
+	--content-background-color: #FBF6EB;
+	/* 字体 · 颜色 */
+	--font-color: #7A4A32;
+
+	/* -- 间距 -- */
+	--margin-left: 5px;
+
+	/* 边框 */
+	--border: 1px solid #DED2BD;
+}
+
 * {
 	margin: 0;
 	padding: 0;
-	background: rgb(245, 220, 198);
 	font-size: 14px;
 }
 
 a {
 	text-decoration: none;
-	color: rgb(16, 127, 238);
+	color: var(--font-color);
 	background-color: transparent;
 }
 
@@ -20,14 +35,4 @@ body {
 
 header {
 	width: 100%;
-}
-
-header div {
-	width: 100%;
-	height: 50px;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	border-bottom: 1px solid #ccc;
-	font-size: 16px;
 }
